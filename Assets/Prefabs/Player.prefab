@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 138202336457045973}
   - component: {fileID: 8180389904141204306}
   - component: {fileID: 5535911866349435215}
+  - component: {fileID: 3748274931800768880}
   m_Layer: 7
   m_Name: Player
   m_TagString: Untagged
@@ -208,7 +209,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5325a346d96d5f44bc53ed683131c99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::playerMovement
-  speed: 15
-  drag: 0.2
-  jumpHeight: 1.5
-  slideThresh: 4
+  jumpHeight: 10
+  slideTime: 1
+--- !u!114 &3748274931800768880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6554796271957338589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 916c19b33bd15df4688122da1699f839, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
