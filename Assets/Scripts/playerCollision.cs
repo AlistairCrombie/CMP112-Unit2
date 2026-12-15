@@ -2,16 +2,15 @@ using UnityEngine;
 
 public class playerCollision : MonoBehaviour
 {
-    LayerMask obstacleCol;
+    int obstacleCol = 9;
 
     private void Start()
     {
-        obstacleCol = LayerMask.GetMask("Obstacle");
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.collider.forceSendLayers.value == obstacleCol)
+        if (collision.gameObject.layer == obstacleCol)
         {
             Destroy(gameObject);
         }
