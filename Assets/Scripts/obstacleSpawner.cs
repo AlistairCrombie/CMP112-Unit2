@@ -17,7 +17,6 @@ public class obstacleSpawner : MonoBehaviour
         ready = false;
 
         int chosen = Mathf.RoundToInt(odds.Evaluate(UnityEngine.Random.value));
-        print(chosen);
 
         GameObject obstacle = Instantiate(obstacleList[chosen]);
         obstacle.transform.position = transform.position;
