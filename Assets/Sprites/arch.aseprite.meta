@@ -127,8 +127,8 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: gate
     originalName: 
-    pivot: {x: 0.5, y: 0.5}
-    alignment: 0
+    pivot: {x: 0.5, y: 0}
+    alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
     rect:
@@ -136,7 +136,7 @@ ScriptedImporter:
       x: 4
       y: 4
       width: 16
-      height: 48
+      height: 11
     spriteID: cee8fa1d90e7aae4ba503e13377d5a4a
     spriteBone: []
     spriteOutline: []
@@ -168,7 +168,7 @@ ScriptedImporter:
         x: 0
         y: 0
         width: 16
-        height: 48
+        height: 11
       spriteId: cee8fa1d90e7aae4ba503e13377d5a4a
     linkedCells: []
     tileCells: []
@@ -202,5 +202,5 @@ ScriptedImporter:
     androidETC2FallbackOverride: 0
   generatePhysicsShape: 0
   secondarySpriteTextures: []
-  previousTextureSize: {x: 32, y: 64}
-  canvasSize: {x: 16, y: 48}
+  previousTextureSize: {x: 32, y: 32}
+  canvasSize: {x: 16, y: 16}

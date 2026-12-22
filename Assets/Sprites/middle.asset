@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: middle
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
+  m_AnimatedSprites:
+  - {fileID: 1861866019545823834, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  - {fileID: -6877212943262764756, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  - {fileID: 738874285298292552, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  - {fileID: -7577294627770955283, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  - {fileID: -1388835523717888191, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  - {fileID: -6864400668817363206, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  - {fileID: -760696172985733516, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  - {fileID: -4639812555675560207, guid: b99bde31e1fc9f34dabbde72f912eced, type: 3}
+  m_MinSpeed: 1
+  m_MaxSpeed: 1
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0
