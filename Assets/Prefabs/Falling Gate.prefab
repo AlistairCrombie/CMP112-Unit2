@@ -110,7 +110,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 0.11
+  m_GravityScale: 0.155
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -171,7 +171,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75e2351d00390fd4197ce277c2d88504, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::obstacleMovement
-  speed: 7.5
+  speed: 8
 --- !u!1 &3689879890304400137
 GameObject:
   m_ObjectHideFlags: 0
@@ -338,4 +338,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75e2351d00390fd4197ce277c2d88504, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 7.5
+  speed: 8
