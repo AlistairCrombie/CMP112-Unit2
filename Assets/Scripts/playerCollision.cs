@@ -9,22 +9,38 @@ public class playerCollision : MonoBehaviour
     public TMP_Text scoreText;
     private int obstacleCol = 9;
 
-
+    //Called 60 times per second
     private void FixedUpdate()
     {
-        if (Physics2D.Raycast(new Vector2(transform.position.x - 1, transform.position.y), Vector2.left).collider.isTrigger == false)
+        //Get details on object directly behind player
+        RaycastHit2D hit = Physics2D.Raycast(new Vector2(transform.position.x - 1, transform.position.y), Vector2.left);
+
+        //Check if object is present
+        if (hit)
         {
-            score += 1;
-            scoreText.text = score.ToString();
-            Physics2D.Raycast(new Vector2(transform.position.x - 1, transform.position.y), Vector2.left).collider.isTrigger = true;
+            //Check if object isn't a trigger
+            if (hit.collider.isTrigger == false)
+            {
+                //Update score
+                score += 1;
+                scoreText.text = score.ToString();
+
+                //Change object to a trigger
+                hit.collider.isTrigger = true;
+            }
         }
     }
 
+    //Called when colliding with another object
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        //Check if other object is an obstacle
         if (collision.gameObject.layer == obstacleCol)
         {
+            //Destroy player
             Destroy(gameObject);
+
+            //Reset scene
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
     }

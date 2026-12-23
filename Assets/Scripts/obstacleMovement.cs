@@ -5,16 +5,19 @@ public class obstacleMovement : MonoBehaviour
     private Rigidbody2D rb;
     public float speed;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    //Called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+
+        //Move to the left at a constant speed
         rb.linearVelocityX = -speed;
     }
 
-    // Update is called once per frame
+    //Called once per frame
     void Update()
     {
+        //Delete if out of range
         if (transform.position.x < -10)
         {
             Destroy(gameObject);
